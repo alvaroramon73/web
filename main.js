@@ -15,9 +15,9 @@ var YOUTUBE = 'https://youtu.be/91VL6n9CPl4';
   var m=src.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/)||src.match(/^([\w-]{11})$/);
   if(m){
     var id=m[1];
-    // portada del vídeo (miniatura de YouTube) con botón de play; al pulsar se carga el reproductor
+    // portada del vídeo (assets/portada-video.jpg) con botón de play; al pulsar se carga el reproductor
     box.innerHTML='<button class="cover" type="button" aria-label="Reproducir el videocurrículum">'+
-      '<img src="https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg" alt="Portada del videocurrículum de Álvaro Ramón Puerta" onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg\'">'+
+      '<img src="assets/portada-video.jpg" alt="Portada del videocurrículum de Álvaro Ramón Puerta" width="1280" height="720">'+
       '<span class="play" aria-hidden="true">▶</span></button>';
     box.querySelector('.cover').addEventListener('click',function(){
       box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0&autoplay=1" title="Videocurrículum de Álvaro Ramón Puerta" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
